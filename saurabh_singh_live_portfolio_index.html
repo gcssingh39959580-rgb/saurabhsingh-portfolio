@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Saurabh Singh — Portfolio</title>
+  <meta name="description" content="Saurabh Singh — Content portfolio and links to work" />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#7dd3fc}
+    html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial}
+    body{background:linear-gradient(180deg,#071025 0%, #071529 60%);color:#e6eef6;padding:24px;}
+    .wrap{max-width:980px;margin:24px auto;padding:28px;background:rgba(255,255,255,0.02);border-radius:12px;box-shadow:0 10px 30px rgba(2,6,23,0.6)}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:84px;height:84px;border-radius:12px;background:linear-gradient(135deg,#0ea5e9,#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px;color:#021124}
+    h1{margin:0;font-size:22px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:20px}
+    .card{background:var(--card);padding:16px;border-radius:10px;min-height:120px}
+    .links a{display:inline-block;margin-right:10px;margin-bottom:8px;padding:8px 12px;background:rgba(125,211,252,0.08);border-radius:8px;color:var(--accent);text-decoration:none;font-weight:600}
+    iframe{width:100%;height:420px;border:0;border-radius:8px;background:#fff}
+    footer{margin-top:18px;color:var(--muted);font-size:13px}
+    @media (max-width:800px){.grid{grid-template-columns:1fr}.avatar{width:64px;height:64px;font-size:22px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar">SS</div>
+      <div>
+        <h1>Saurabh Singh</h1>
+        <p class="lead">Content portfolio — curated links to writing, projects and resources.</p>
+        <div style="margin-top:8px" class="links">
+          <!-- Provided links -->
+          <a href="https://fueler.io/saurabhsingh" target="_blank" rel="noopener">Fueler profile</a>
+          <a href="https://docs.google.com/spreadsheets/d/1KkA7BTjFn8yxC7vMPzlr7vezy5OTt0_4/edit?rtpof=true" target="_blank" rel="noopener">Master sheet (Google)</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <section class="card">
+        <h3 style="margin-top:0">About</h3>
+        <p style="color:var(--muted)">Short intro you can edit: I write about finance, content strategy, and growth. Host of The Mutual Fund Talk. This page aggregates published work, assets, and contact details.</p>
+        <p style="margin-top:12px"><strong>Quick actions</strong></p>
+        <ul style="color:var(--muted);margin:6px 0 0;padding-left:18px">
+          <li>Download full portfolio as HTML from this page (save as <code>index.html</code>).</li>
+          <li>Publish Google Sheet to web (File → Publish to web) to embed it below.</li>
+          <li>Enable GitHub Pages or Netlify to make this live (steps below).</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h3 style="margin-top:0">Contact</h3>
+        <p style="color:var(--muted)">Email: <a href="mailto:saurabh@example.com" style="color:var(--accent);text-decoration:none">saurabh@example.com</a></p>
+        <p style="color:var(--muted)">Location: India • Open to freelance & collaborations</p>
+      </section>
+
+      <section class="card" style="grid-column:1 / -1">
+        <h3 style="margin-top:0">Embedded — Fueler profile</h3>
+        <p style="color:var(--muted);margin-top:6px">If the site allows embedding, the profile appears below. If not, the link above opens the profile in a new tab.</p>
+        <iframe src="https://fueler.io/saurabhsingh" title="Fueler profile" sandbox="allow-same-origin allow-scripts allow-popups" onerror="this.parentNode.querySelector('.fail').style.display='block';this.style.display='none'"></iframe>
+        <div class="fail" style="display:none;color:var(--muted);margin-top:10px">If embedding fails (some sites block iframes), use the Fueler link at the top.</div>
+      </section>
+
+      <section class="card" style="grid-column:1 / -1">
+        <h3 style="margin-top:0">Master Google Sheet (embed)</h3>
+        <p style="color:var(--muted);margin-top:6px">To embed your sheet below: open the sheet → File → Publish to web → choose the sheet and copy the published <em>web</em> URL. Replace the <code>src</code> below with that published URL.</p>
+        <!-- Default uses the edit link; for a true embed, publish to web and replace src -->
+        <iframe id="sheetFrame" src="https://docs.google.com/spreadsheets/d/1KkA7BTjFn8yxC7vMPzlr7vezy5OTt0_4/preview" title="Master sheet preview"></iframe>
+      </section>
+
+      <section class="card">
+        <h3 style="margin-top:0">Other resources</h3>
+        <ul style="color:var(--muted);margin:6px 0 0;padding-left:18px">
+          <li>Blog posts — link to your Medium/Personal blog</li>
+          <li>YouTube channel — playlist highlights</li>
+          <li>Notion/GitHub — project case studies & downloads</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h3 style="margin-top:0">Notes</h3>
+        <p style="color:var(--muted)">This single-file portfolio is intentionally minimal so you can host it quickly. Edit the text, add sections, or swap the iframe sources to any public URL.</p>
+      </section>
+    </div>
+
+    <footer>
+      <div>Made with ❤️ • Export this file as <code>index.html</code> and host with GitHub Pages or Netlify.</div>
+    </footer>
+  </div>
+</body>
+</html>
